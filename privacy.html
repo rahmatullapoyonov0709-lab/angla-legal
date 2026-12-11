@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Angla</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #050713;
+      --card: rgba(255, 255, 255, 0.06);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #F7F7FA;
+      --muted: #A8ADBB;
+      --gold: #F4B83F;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F2F4F9;
+        --card: rgba(255, 255, 255, 0.85);
+        --border: rgba(21, 24, 36, 0.12);
+        --text: #141724;
+        --muted: #5A5F70;
+        --gold: #C87D0A;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    header { margin-bottom: 24px; }
+    .brand { color: var(--gold); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 13px; }
+    h1 { margin: 6px 0 4px; font-size: 28px; line-height: 1.2; }
+    .updated { color: var(--muted); font-size: 14px; }
+    nav { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 28px; }
+    nav a {
+      color: var(--text); text-decoration: none; font-size: 14px; font-weight: 600;
+      padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card);
+    }
+    nav a.active { border-color: var(--gold); color: var(--gold); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    h2 { margin: 0 0 10px; font-size: 17px; }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">Angla · Languashelf</div>
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated: December 9, 2026</div>
+      <nav>
+        <a href="/privacy.html" class="active">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="/account-deletion.html">Account Deletion</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>1. Who we are</h2>
+      <p>Angla is operated by Languashelf ("we", "us"). Angla helps people learn English by reading graded books and articles, with optional AI translations and word explanations.</p>
+      <p>You can contact us about privacy at <a href="mailto:support@angla.com">support@angla.com</a>.</p>
+    </section>
+
+    <section>
+      <h2>2. Information we collect</h2>
+      <p><strong>Account information:</strong> your name, email address, username, profile photo and sign-in provider. If you sign in with Google, we receive the name and email address associated with that Google account.</p>
+      <p><strong>Learning data:</strong> the books and articles you open, reading progress, reading sessions, daily activity, saved vocabulary and AI lookup history needed to show word explanations again.</p>
+      <p><strong>Community content:</strong> comments, replies, ratings and likes you post on book pages. Comments and replies are visible to other users of Angla.</p>
+      <p><strong>AI lookups:</strong> the English word or sentence you tap, a small amount of surrounding text, and the translation language you selected. We send this to our Cloudflare Worker and to the Google Gemini API so we can return a translation or explanation.</p>
+      <p><strong>Technical data:</strong> IP address and request timestamps used for security, rate limiting and abuse prevention, plus app version and device language needed to operate the service.</p>
+      <p><strong>Settings stored on your device:</strong> translation language, theme, reader preferences, cached covers, cached lookups and your blocked-user list.</p>
+    </section>
+
+    <section>
+      <h2>3. How we use information</h2>
+      <p>To create and secure your account, sign you in and sync your profile.</p>
+      <p>To save reading progress, streaks, vocabulary and flashcards across devices.</p>
+      <p>To provide AI translations and word explanations in your chosen translation language.</p>
+      <p>To display comments, ratings and replies and to keep the community safe.</p>
+      <p>To prevent abuse, enforce daily quotas and fix technical problems.</p>
+      <p>To comply with applicable law and enforce our Terms of Service.</p>
+    </section>
+
+    <section>
+      <h2>4. AI processing and Google Gemini</h2>
+      <p>When you tap a sentence or hold a word, the selected English text and a small amount of context are sent through our Cloudflare Worker to the Google Gemini API. The result is returned to your device and may be cached so the same lookup loads faster later.</p>
+      <p>We do not send your entire book, your password or your email address to the AI provider as part of a lookup. AI output can be inaccurate or incomplete and should not be treated as professional advice.</p>
+      <p>Google processes API requests under its own terms and privacy policy. We use the paid Gemini API through our server; no Gemini API key is stored in the app.</p>
+    </section>
+
+    <section>
+      <h2>5. Service providers</h2>
+      <p>We use Google Firebase Authentication for sign-in, Cloudflare (D1 database, R2 object storage and Workers) for hosting and data storage, and Google Gemini for AI lookups. These providers process data on our behalf so the service can operate.</p>
+      <p>We do not sell your personal information and we do not share it for advertising. We may disclose information if required by law, to protect users, or to investigate abuse.</p>
+    </section>
+
+    <section>
+      <h2>6. Storage, retention and deletion</h2>
+      <p>Your account data is stored while your account is active. You can delete your account at any time in Angla: Settings &rarr; Delete account. You will be asked to type DELETE and confirm.</p>
+      <p>Deleting your account removes your profile, uploaded photo, reading progress, vocabulary, activity records, likes and comments from our active systems, and deletes your Firebase Authentication account. We may keep limited security or legal records where required.</p>
+      <p>If you cannot access the app, you can request deletion by emailing <a href="mailto:support@angla.com">support@angla.com</a> from the email address linked to your account. We aim to process requests within 30 days.</p>
+    </section>
+
+    <section>
+      <h2>7. Security</h2>
+      <p>Data is encrypted in transit using HTTPS. We use Firebase ID tokens, server-side authorization and rate limits to protect accounts and our API. No method of transmission or storage is completely secure, so please use a strong, unique password.</p>
+    </section>
+
+    <section>
+      <h2>8. Children</h2>
+      <p>Angla is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has created an account, contact <a href="mailto:support@angla.com">support@angla.com</a> and we will delete it.</p>
+    </section>
+
+    <section>
+      <h2>9. Your choices and rights</h2>
+      <p>You can change your translation language and theme in Settings, update your name and username, remove your profile photo, block other users and delete your account. Depending on your country, you may also have rights to access, correct, export or restrict processing of your personal data. Contact <a href="mailto:support@angla.com">support@angla.com</a> to exercise them.</p>
+    </section>
+
+    <section>
+      <h2>10. Changes to this policy</h2>
+      <p>We may update this policy when the app or the law changes. We will post the new version in the app and update the date above. Continued use after an update means you accept the revised policy.</p>
+    </section>
+
+    <section>
+      <h2>11. Contact</h2>
+      <p>Questions, privacy requests or complaints: <a href="mailto:support@angla.com">support@angla.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
